@@ -5,6 +5,7 @@ I make games (two of them for Steam), Windows desktop apps, iOS apps, open-sourc
 #### Apps and tools I've made
 
 <p>
+<a href="https://github.com/blgymtr/badge-shelf"><img src="assets/badges/badge-shelf.svg" height="28" alt="badge-shelf: profile badge shelf"></a>
 <a href="https://github.com/blgymtr/multi-lesson-path"><img src="assets/badges/multi-lesson-path.svg" height="28" alt="multi-lesson-path: lesson memory"></a>
 <a href="https://github.com/blgymtr/claude-base"><img src="assets/badges/claude-base.svg" height="28" alt="Claude Base: claude dashboard"></a>
 <a href="https://github.com/blgymtr/burp-error-checker"><img src="assets/badges/burp-error-checker.svg" height="28" alt="Burp Error Checker: extension diagnostics"></a>
@@ -58,4 +59,4 @@ I make games (two of them for Steam), Windows desktop apps, iOS apps, open-sourc
 <img src="assets/badges/oubrals-lantern.svg" height="28" alt="Oubral's Lantern: isometric pixel rpg">
 </p>
 
-<sub>Every project page has its own README in English, French, Spanish and German, with screenshots and ideas for future work.</sub>
+<sub>Every project page has its own README in English, French, Spanish and German, with screenshots and ideas for future work. This shelf is built with <a href="https://github.com/blgymtr/badge-shelf">badge-shelf</a>.</sub>
