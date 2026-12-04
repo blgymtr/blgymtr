@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="blgymtr: indie games, desktop and iOS apps, open-source tools, bug bounty">
+<img src="assets/banner.svg" width="100%" alt="blgymtr: indie games, desktop and iOS apps, open-source tools, security analysis, bug bounty">
 
 I make games (two of them for Steam), Windows desktop apps, iOS apps, open-source developer tools and security tools, and I hunt bugs in public bug bounty programs. When the right tool doesn't exist, I build it and publish it here for free.
 
